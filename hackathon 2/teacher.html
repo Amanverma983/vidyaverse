@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Dashboard</title>
+  <link rel="stylesheet" href="teacher.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="logo.png.jfif" alt="Logo" class="sidebar-logo">
+        <h2>Teacher Panel</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#attendance">📊 Attendance</a></li>
+          <li><a href="#videos">🎥 Videos</a></li>
+          <li><a href="#dpp">📄 DPP / PDFs</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Watermark background -->
+      <div class="vector-bg"></div>
+
+      <!-- Top Bar -->
+      <header class="topbar">
+        <h1>Welcome, Teacher</h1>
+        <a href="index.html" class="logout-btn">Logout</a>
+      </header>
+
+      <!-- Attendance Section -->
+      <section id="attendance" class="card">
+        <h2>📊 Student Attendance</h2>
+        <p>Select a class and subject to mark attendance.</p>
+        <form>
+          <select class="class-select">
+            <option value="">-- Select Class --</option>
+            <option>Nursery</option>
+            <option>KG</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <option>Class 4</option>
+            <option>Class 5</option>
+            <option>Class 6</option>
+            <option>Class 7</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
+          </select>
+
+          <select class="subject-select">
+            <option value="">-- Select Subject --</option>
+            <option>Maths</option>
+            <option>Science</option>
+            <option>SST</option>
+            <option>English</option>
+            <option>Hindi</option>
+          </select>
+
+          <button type="button" class="upload-btn small-btn">Show Attendance</button>
+        </form>
+
+        <!-- Class-wise Attendance Table -->
+        <div class="attendance-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Roll No.</th>
+                <th>Student Name</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Aarav Sharma</td>
+                <td>
+                  <select class="status-select">
+                    <option>Present</option>
+                    <option>Absent</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Priya Singh</td>
+                <td>
+                  <select class="status-select">
+                    <option>Present</option>
+                    <option>Absent</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Rohan Kumar</td>
+                <td>
+                  <select class="status-select">
+                    <option>Present</option>
+                    <option>Absent</option>
+                  </select>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="upload-btn small-btn">Save Attendance</button>
+        </div>
+      </section>
+
+      <!-- Video Upload -->
+      <section id="videos" class="card">
+        <h2>🎥 Upload Lecture Videos</h2>
+        <form>
+          <select class="class-select">
+            <option value="">-- Select Class --</option>
+            <option>Nursery</option>
+            <option>KG</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <option>Class 4</option>
+            <option>Class 5</option>
+            <option>Class 6</option>
+            <option>Class 7</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
+          </select>
+          <select class="subject-select">
+            <option value="">-- Select Subject --</option>
+            <option>Maths</option>
+            <option>Science</option>
+            <option>SST</option>
+            <option>English</option>
+            <option>Hindi</option>
+          </select>
+          <input type="file" accept="video/*" class="file-input">
+          <button type="submit" class="upload-btn small-btn">⬆ Upload</button>
+        </form>
+      </section>
+
+      <!-- DPP / PDF Upload -->
+      <section id="dpp" class="card">
+        <h2>📄 Upload DPP / PDFs</h2>
+        <form>
+          <select class="class-select">
+            <option value="">-- Select Class --</option>
+            <option>Nursery</option>
+            <option>KG</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <option>Class 4</option>
+            <option>Class 5</option>
+            <option>Class 6</option>
+            <option>Class 7</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
+          </select>
+          <select class="subject-select">
+            <option value="">-- Select Subject --</option>
+            <option>Maths</option>
+            <option>Science</option>
+            <option>SST</option>
+            <option>English</option>
+            <option>Hindi</option>
+          </select>
+          <input type="file" accept=".pdf" class="file-input">
+          <button type="submit" class="upload-btn small-btn">⬆ Upload</button>
+        </form>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

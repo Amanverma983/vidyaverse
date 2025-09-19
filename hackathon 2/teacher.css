@@ -1,0 +1,243 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f8fafc;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #f0f4f9;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  border-right: 1px solid #ddd;
+  z-index: 3;
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.sidebar-logo {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50% / 40%;
+  margin-bottom: 10px;
+  border: 3px solid #0077cc;
+  background: white;
+}
+
+.sidebar-header h2 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0077cc;
+}
+
+.sidebar nav ul {
+  list-style: none;
+}
+
+.sidebar nav ul li {
+  margin: 12px 0;
+}
+
+.sidebar nav ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 10px 20px;
+  display: block;
+  transition: background 0.3s;
+  border-radius: 6px;
+}
+
+.sidebar nav ul li a:hover {
+  background: #e3e9f2;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Vector Watermark - right side */
+.vector-bg {
+  background: url("vector.jpg") no-repeat right center;
+  background-size: 35%;
+  opacity: 0.08;
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  bottom: 40px;
+  width: 400px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  padding: 15px 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.topbar h1 {
+  font-size: 20px;
+  color: #333;
+}
+
+.logout-btn {
+  background: linear-gradient(45deg, #ff4e50, #fc913a);
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  transition: opacity 0.3s;
+}
+
+.logout-btn:hover {
+  opacity: 0.9;
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  position: relative;
+  z-index: 2;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.card p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.card form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Dropdown Select */
+.class-select,
+.subject-select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9fafb;
+  font-size: 13px;
+  width: 160px;
+  cursor: pointer;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.class-select:hover,
+.subject-select:hover {
+  border-color: #0077cc;
+  box-shadow: 0px 2px 6px rgba(0,119,204,0.2);
+}
+
+/* File Input */
+.file-input {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9fafb;
+  font-size: 13px;
+  width: 160px;
+}
+
+/* Upload Buttons */
+.upload-btn {
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+  box-shadow: 0px 4px 10px rgba(106, 17, 203, 0.3);
+}
+
+.upload-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 15px rgba(37, 117, 252, 0.4);
+}
+
+.small-btn {
+  padding: 6px 14px;
+  max-width: 120px;
+  text-align: center;
+}
+
+/* Attendance Table */
+.attendance-table {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.attendance-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.attendance-table th,
+.attendance-table td {
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.attendance-table th {
+  background: #0077cc;
+  color: #fff;
+}
+
+.status-select {
+  padding: 4px 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 13px;
+  background: #f9fafb;
+  cursor: pointer;
+}

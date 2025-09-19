@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="logo.png.jfif" alt="Logo" class="sidebar-logo">
+        <h2>Student Panel</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#attendance">📊 Attendance</a></li>
+          <li><a href="#videos">🎥 Videos</a></li>
+          <li><a href="#assignments">📄 Assignments</a></li>
+          <li><a href="#notices">📢 Notices</a></li>
+          <li><a href="#profile">👤 Profile</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Vector Watermark -->
+      <div class="vector-bg"></div>
+
+      <!-- Top Bar -->
+      <header class="topbar">
+        <h1>Welcome, Student</h1>
+        <a href="index.html" class="logout-btn">Logout</a>
+      </header>
+
+      <!-- Attendance Section -->
+      <section id="attendance" class="card">
+        <h2>📊 My Attendance</h2>
+        <p>Here’s your attendance record.</p>
+        <div class="attendance-table">
+          <table>
+            <thead>
+              <tr>
+                <th>Subject</th>
+                <th>Classes Held</th>
+                <th>Classes Attended</th>
+                <th>Percentage</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Maths</td>
+                <td>20</td>
+                <td>18</td>
+                <td>90%</td>
+              </tr>
+              <tr>
+                <td>Science</td>
+                <td>22</td>
+                <td>20</td>
+                <td>91%</td>
+              </tr>
+              <tr>
+                <td>English</td>
+                <td>18</td>
+                <td>16</td>
+                <td>89%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Videos Section -->
+      <section id="videos" class="card">
+        <h2>🎥 Lecture Videos</h2>
+        <ul class="video-list">
+          <li><a href="#">📹 Maths – Algebra Basics</a></li>
+          <li><a href="#">📹 Science – Human Digestive System</a></li>
+          <li><a href="#">📹 English – Grammar Tenses</a></li>
+        </ul>
+      </section>
+
+      <!-- Assignments Section -->
+      <section id="assignments" class="card">
+        <h2>📄 Assignments / DPPs</h2>
+        <ul class="assignment-list">
+          <li><a href="#">📥 Maths Worksheet 1 (PDF)</a></li>
+          <li><a href="#">📥 Science DPP – Respiration (PDF)</a></li>
+          <li><a href="#">📥 English Reading Exercise (PDF)</a></li>
+        </ul>
+      </section>
+
+      <!-- Notices Section -->
+      <section id="notices" class="card">
+        <h2>📢 Notices</h2>
+        <ul class="notice-list">
+          <li>🗓️ PTM scheduled on 25th Sept</li>
+          <li>📚 Science Fair on 30th Sept</li>
+          <li>🏆 Sports Day on 5th Oct</li>
+        </ul>
+      </section>
+
+      <!-- Profile Section -->
+      <section id="profile" class="card">
+        <h2>👤 My Profile</h2>
+        <p><strong>Name:</strong> Rohan Sharma</p>
+        <p><strong>Class:</strong> 10</p>
+        <p><strong>Roll No:</strong> 23</p>
+        <p><strong>Email:</strong> rohan.sharma@example.com</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
